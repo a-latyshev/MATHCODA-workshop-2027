@@ -926,7 +926,22 @@ html.dark .hover-card-content,
 html.dark .hover-card-content,
 .dark .hover-card-content {
   background-color: #1e293b !important;
-  border-radius: 0.25rem !important;
+  border: 1px solid #334155 !important;
+  border-radius: 0.375rem !important;
+  color: #cbd5e1 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5) !important;
+}
+
+html.dark .hover-card-content *,
+html.dark .hover-card-content .prose,
+html.dark .hover-card-content p,
+html.dark .hover-card-content div,
+.dark .hover-card-content *,
+.dark .hover-card-content .prose,
+.dark .hover-card-content p,
+.dark .hover-card-content div {
+  color: #cbd5e1 !important;
+  -webkit-text-fill-color: #cbd5e1 !important;
 }
 
 html.dark .hover-document,
@@ -946,7 +961,33 @@ html.dark .hover-document p,
   color: #cbd5e1 !important;
 }
 
+html.dark [data-radix-popper-content-wrapper] svg polygon,
+html.dark [data-radix-popper-content-wrapper] svg path,
+html.dark .hover-card-content svg polygon,
+html.dark .hover-card-content svg path,
+.dark [data-radix-popper-content-wrapper] svg polygon,
+.dark [data-radix-popper-content-wrapper] svg path,
+.dark .hover-card-content svg polygon,
+.dark .hover-card-content svg path {
+  fill: #1e293b !important;
+}
+
 @media (prefers-color-scheme: dark) {
+  :root:not(.light) .hover-card-content {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: #cbd5e1 !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5) !important;
+  }
+
+  :root:not(.light) .hover-card-content *,
+  :root:not(.light) .hover-card-content .prose,
+  :root:not(.light) .hover-card-content p,
+  :root:not(.light) .hover-card-content div {
+    color: #cbd5e1 !important;
+    -webkit-text-fill-color: #cbd5e1 !important;
+  }
+
   :root:not(.light) .hover-document {
     background-color: #1e293b !important;
     border-color: #475569 !important;
@@ -959,6 +1000,13 @@ html.dark .hover-document p,
 
   :root:not(.light) .hover-document p {
     color: #cbd5e1 !important;
+  }
+
+  :root:not(.light) [data-radix-popper-content-wrapper] svg polygon,
+  :root:not(.light) [data-radix-popper-content-wrapper] svg path,
+  :root:not(.light) .hover-card-content svg polygon,
+  :root:not(.light) .hover-card-content svg path {
+    fill: #1e293b !important;
   }
 }
 
@@ -1107,3 +1155,36 @@ html.dark .myst-fm-author-popover-content svg path,
     fill: #1e293b !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Sidebar Navigation: Speakers Dropdown Suppression
+   --------------------------------------------------------------------------
+   WHY THIS IS NEEDED:
+   In Jupyter Book 2 / MyST (`mystmd`), setting `hidden: true` on an entry in
+   `project.toc` removes the page from the build manifest (`config.json`).
+   Consequently, the static site builder (`jupyter-book build --html`) skips
+   compiling those pages, leading to 404 "File Not Found" errors on static hosts
+   such as GitHub Pages (e.g. for `/sophia-loizidou`, `/ali-atabaigialami`).
+
+   To guarantee that all abstract pages are statically pre-rendered and accessible
+   via direct links from the Schedule and Speakers list, they must be registered
+   in `project.toc` (configured as `children` under `speakers.md` in `myst.yml`).
+
+   Because `book-theme` natively renders all TOC children as an expandable folder
+   in the primary sidebar, having 20+ talks would heavily clutter the top-level
+   navigation. The rules below suppress the collapsible folder caret button and
+   the nested submenu for the Speakers item, keeping "Speakers" looking and
+   behaving like a clean, flat navigation link while keeping the underlying
+   static HTML pages fully compiled and accessible.
+   -------------------------------------------------------------------------- */
+div.myst-toc-item:has(> a[href$="/speakers"]) > button,
+div:has(> a[href$="/speakers"]) > button,
+div.myst-toc-item:has(> a[href$="/speakers"]) ~ div.collapsible-content,
+div:has(> a[href$="/speakers"]) ~ div.collapsible-content {
+  display: none !important;
+}
+
+div.myst-toc-item:has(> a[href$="/speakers"]) {
+  padding-right: 0.5rem !important;
+}
+

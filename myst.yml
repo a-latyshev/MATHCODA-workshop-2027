@@ -26,13 +26,10 @@ project:
       title: Programme & Schedule
     - file: speakers.md
       title: Speakers
-    # Keep abstract links available without showing a Speakers dropdown.
-    - file: abstracts/day1/sophia-loizidou.md
-      hidden: true
-    - file: abstracts/day2/ali-atabaigialami.md
-      hidden: true
-    - file: abstracts/day4/andrey-latyshev/andrey-latyshev.md
-      hidden: true
+      # Abstract pages are nested here so mystmd compiles them into static HTML (avoiding 404s).
+      # The sidebar dropdown caret and nested submenu are visually suppressed via custom.css.
+      children:
+        - pattern: "abstracts/day*/**/*.md"
     - file: abstracts/template.md
       title: Submission Templates
     - file: practical-info.md

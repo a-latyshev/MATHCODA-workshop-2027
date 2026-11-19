@@ -37,7 +37,7 @@ Titles and abstracts are still being collected. Speakers may consult the
 
 :::{grid-item-card} Sophia Loizidou
 **University of Luxembourg, Luxembourg**  
-[Read Abstract »](abstracts/day1/sophia-loizidou/sophia-loizidou.md#loizidou-abstract)
+[Read Abstract »](abstracts/day1/sophia-loizidou.md#loizidou-abstract)
 :::
 
 ::::
@@ -75,7 +75,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 :::
 
 :::{grid-item-card} Ali Atabaigialami
-**University of Luxembourg, Luxembourg**
+**University of Luxembourg, Luxembourg**  
+[Read Abstract »](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract)
 :::
 
 ::::

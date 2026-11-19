@@ -149,5 +149,6 @@ Joint work with Coauthor Firstname Lastname (Institute Name, Country).
 
 To see how submitted abstracts appear on the workshop website, consult the following live examples:
 
-- [Sophia Loizidou — Arctan-skewing: a new skewing scheme on the hypertorus](day1/sophia-loizidou/sophia-loizidou.md) (submitted via LaTeX)
+- [Sophia Loizidou — Arctan-skewing: a new skewing scheme on the hypertorus](day1/sophia-loizidou.md) (submitted via LaTeX)
+- [Ali Atabaigi — Generalized Empirical Saddlepoint Estimators](day2/ali-atabaigialami.md) (submitted via LaTeX)
 - [Andrey Latyshev — Influence of stochastic surface imperfections on fracture nucleation in variational phase-field](day4/andrey-latyshev/andrey-latyshev.md) (with display formulas and bibliography)

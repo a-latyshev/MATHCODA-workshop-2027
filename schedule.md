@@ -52,7 +52,7 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | **11:15 – 11:30** | *Break* |  |
 | **11:30 – 12:30** | **Talks** |  |
 | **12:30 – 13:45** | *Lunch Break* |  |
-| **13:45 – 14:15** | **Sophia Loizidou** | [Arctan-skewing: a new skewing scheme on the hypertorus](abstracts/day1/sophia-loizidou/sophia-loizidou.md#loizidou-abstract) |
+| **13:45 – 14:15** | **Sophia Loizidou** | [Arctan-skewing: a new skewing scheme on the hypertorus](abstracts/day1/sophia-loizidou.md#loizidou-abstract) |
 ```
 
 ```{tab-item} Day 2: Tuesday, 26 Jan
@@ -70,7 +70,7 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | **11:30 – 12:30** | **Talks** |  |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Francisco Pina** | TBA |
-| **14:15 – 14:45** | **Ali Atabaigialami** | TBA |
+| **14:15 – 14:45** | **Ali Atabaigialami** | [Generalized Empirical Saddlepoint Estimators](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) |
 ```
 
 ```{tab-item} Day 3: Wednesday, 27 Jan

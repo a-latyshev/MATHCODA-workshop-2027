@@ -27,7 +27,9 @@ project:
     - file: speakers.md
       title: Speakers
     # Keep abstract links available without showing a Speakers dropdown.
-    - file: abstracts/day1/sophia-loizidou/sophia-loizidou.md
+    - file: abstracts/day1/sophia-loizidou.md
+      hidden: true
+    - file: abstracts/day2/ali-atabaigialami.md
       hidden: true
     - file: abstracts/day4/andrey-latyshev/andrey-latyshev.md
       hidden: true

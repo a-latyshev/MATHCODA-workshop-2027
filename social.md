@@ -8,9 +8,14 @@ description: Social programme for MATHCODA 2027
 :::{grid-item-card} Guided visit at Mudam
 **Tuesday, 26 January 2027, 16:00–17:30**
 
-[Mudam](https://www.mudam.com/) (Musée d’Art Moderne Grand-Duc Jean) is Luxembourg’s museum of contemporary art. I. M. Pei designed the museum building in Park Dräi Eechelen in Luxembourg City.
+[Mudam](https://www.mudam.com/) (Musée d’Art Moderne Grand-Duc Jean) is
+Luxembourg’s museum of contemporary art. I. M. Pei designed the museum building
+in Park Dräi Eechelen in Luxembourg City.
 
-Travel instructions will be announced at the workshop. [View Mudam on Google Maps](https://www.google.com/maps/search/?api=1&query=Mudam%2C+3+Park+Dr%C3%A4i+Eechelen%2C+Luxembourg+City)
+Travel instructions will be announced at the workshop.
+
+[View Mudam on Google
+Maps](https://www.google.com/maps/search/?api=1&query=Mudam%2C+3+Park+Dr%C3%A4i+Eechelen%2C+Luxembourg+City)
 
 ```{image} assets/social-mudam.jpg
 :alt: Mudam on a sunny winter day in Luxembourg City
@@ -23,7 +28,8 @@ Travel instructions will be announced at the workshop. [View Mudam on Google Map
 :::{grid-item-card} Conference dinner at Nonna Nenetta
 **Wednesday, 27 January 2027, 19:30**
 
-[View Nonna Nenetta 2.0 on Google Maps](https://www.google.com/maps/search/?api=1&query=Nonna+Nenetta+2.0%2C+3+Avenue+du+Swing%2C+Belval%2C+Luxembourg)
+[View Nonna Nenetta 2.0 on Google
+Maps](https://www.google.com/maps/search/?api=1&query=Nonna+Nenetta+2.0%2C+3+Avenue+du+Swing%2C+Belval%2C+Luxembourg)
 :::
 
 ::::

@@ -17,7 +17,8 @@ in Park Dräi Eechelen in Luxembourg City.
 **Getting there by train**
 
 Take the direct **RE 414** from **Belval-Université at 15:09** to
-**Pfaffenthal-Kirchberg at 15:47** (38 minutes).
+**Pfaffenthal-Kirchberg at 15:47** (38 minutes). We will then guide
+you to MUDAM to begin the tour.
 
 [View the journey in the CFL timetable](https://www.cfl.lu/en-gb/search/searchresult?SearchDepartureExtId=9460002&SearchDeparture=Belval-Universit%C3%A9&SearchArrivalExtId=8200102&SearchArrival=Pfaffenthal-Kirchberg&departureBullets=departure&SearchDate=26%2F01%2F2027&SearchTime=14%3A34)
 

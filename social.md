@@ -12,7 +12,12 @@ description: Social programme for MATHCODA 2027
 Luxembourg’s museum of contemporary art. I. M. Pei designed the museum building
 in Park Dräi Eechelen in Luxembourg City.
 
-Travel instructions will be announced at the workshop.
+**Getting there by train**
+
+Take the direct **RE 414** from **Belval-Université at 15:09** to
+**Pfaffenthal-Kirchberg at 15:47** (38 minutes).
+
+[View the journey in the CFL timetable](https://www.cfl.lu/en-gb/search/searchresult?SearchDepartureExtId=9460002&SearchDeparture=Belval-Universit%C3%A9&SearchArrivalExtId=8200102&SearchArrival=Pfaffenthal-Kirchberg&departureBullets=departure&SearchDate=26%2F01%2F2027&SearchTime=14%3A34)
 
 [View Mudam on Google
 Maps](https://www.google.com/maps/search/?api=1&query=Mudam%2C+3+Park+Dr%C3%A4i+Eechelen%2C+Luxembourg+City)

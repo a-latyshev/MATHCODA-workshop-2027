@@ -71,6 +71,7 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Francisco Pina** | TBA |
 | **14:15 – 14:45** | **Ali Atabaigialami** | [Generalized Empirical Saddlepoint Estimators](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) |
+| **15:09 – 15:47** | Train to Mudam | Direct RE 414 · Belval-Université → Pfaffenthal-Kirchberg |
 | **16:00 – 17:30** | Guided visit | Mudam |
 ```
 

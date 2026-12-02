@@ -28,7 +28,7 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 
 ---
 
-The [social programme](social.md) is still being prepared. Details will be announced in due course.
+See the [social programme](social.md) for the guided visit and conference dinner.
 
 ## Detailed Daily Timetable
 
@@ -71,6 +71,7 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Francisco Pina** | TBA |
 | **14:15 – 14:45** | **Ali Atabaigialami** | [Generalized Empirical Saddlepoint Estimators](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) |
+| **16:00 – 17:30** | Guided visit | Mudam |
 ```
 
 ```{tab-item} Day 3: Wednesday, 27 Jan
@@ -89,6 +90,7 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Lucia Celli** | TBA |
 | **14:15 – 14:45** | **Luís da Maia** | TBA |
+| **19:30** | Conference dinner | Nonna Nenetta |
 ```
 
 ```{tab-item} Day 4: Thursday, 28 Jan

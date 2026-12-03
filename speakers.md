@@ -136,6 +136,10 @@ Further speaker announcements for this day are forthcoming.
 **École nationale des ponts et chaussées, France**
 :::
 
+:::{grid-item-card} Prof. Amal Alghamdi
+**King Fahd University of Petroleum & Minerals, Saudi Arabia**
+:::
+
 :::{grid-item-card} Dr. Viachslav Karnaev
 **University of Basel, Switzerland**
 :::

@@ -19,8 +19,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 *Keynote talk*
 :::
 
-:::{grid-item-card} Prof. Andrea Meilan
-**Universidad Carlos III de Madrid, Spain**
+:::{grid-item-card} Prof. Rosaria Simone
+**University of Naples Federico II, Italy**
 :::
 
 :::{grid-item-card} Prof. Dimitris Karlis
@@ -31,8 +31,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 **University of Manchester, UK**
 :::
 
-:::{grid-item-card} Prof. Rosaria Simone
-**University of Naples Federico II, Italy**
+:::{grid-item-card} Prof. Andrea Meilan
+**Universidad Carlos III de Madrid, Spain**
 :::
 
 :::{grid-item-card} Sophia Loizidou
@@ -104,16 +104,16 @@ Titles and abstracts are still being collected. Speakers may consult the
 **University of Guelph, Canada**
 :::
 
+:::{grid-item-card} Eloy Mosig
+**University of Pisa, Italy**
+:::
+
 :::{grid-item-card} Lucia Celli
 **University of Luxembourg, Luxembourg**
 :::
 
 :::{grid-item-card} Luís da Maia
 **University of Luxembourg, Luxembourg**
-:::
-
-:::{grid-item-card} To be announced
-Further speaker announcements for this day are forthcoming.
 :::
 
 ::::

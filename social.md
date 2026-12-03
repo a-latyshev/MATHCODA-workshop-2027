@@ -33,8 +33,8 @@ Maps](https://www.google.com/maps/search/?api=1&query=Mudam%2C+3+Park+Dr%C3%A4i+
 <span class="social-credit"><a href="https://commons.wikimedia.org/wiki/File:MUDAM_in_winter.jpg">MUDAM in winter</a> by Denise Hastert, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</span>
 :::
 
-:::{grid-item-card} Conference dinner at Nonna Nenetta
-(conference-dinner)=
+:::{grid-item-card} Workshop dinner at Nonna Nenetta
+(workshop-dinner)=
 **Wednesday, 27 January 2027, 19:30**
 
 [View Nonna Nenetta 2.0 on Google

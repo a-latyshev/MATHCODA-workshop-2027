@@ -25,7 +25,7 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 | **12:30–13:45** | *Lunch Break* | *Lunch Break* | *Lunch Break* | *Lunch Break* |
 | **13:45–14:15** | 1 Talk | 1 Talk | 1 Talk | 1 Talk |
 | **14:15–14:45** | - | 1 Talk | 1 Talk | **Closing Ceremony** |
-| **Social** | - | [15:09 train](social.md#mudam-train) · [16:00 Mudam visit](social.md#mudam-visit) | [19:30 Conference dinner](social.md#conference-dinner) | - |
+| **Social** | - | [15:09 train](social.md#mudam-train) · [16:00 Mudam visit](social.md#mudam-visit) | [19:30 Workshop dinner](social.md#conference-dinner) | - |
 
 ## Detailed Daily Timetable
 

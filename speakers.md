@@ -149,8 +149,4 @@ Titles and abstracts are still being collected. Speakers may consult the
 [Read Abstract »](abstracts/day4/andrey-latyshev/andrey-latyshev.md#latyshev-abstract)
 :::
 
-:::{grid-item-card} To be announced
-Further speaker announcements for this day are forthcoming.
-:::
-
 ::::

@@ -43,11 +43,13 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | :--- | :--- | :--- |
 | **08:00 – 08:45** | **Registration & Welcome Coffee** | Badge pickup, tea, coffee, and pastries |
 | **08:45 – 09:00** | **Opening Ceremony** | Welcome remarks |
-| **09:00 – 09:45** | **Keynote Talk** |  |
+| **09:00 – 09:45** | **Prof. John Kent** (*Keynote*) | TBA |
 | **09:45 – 10:15** | *Coffee Break* |  |
-| **10:15 – 11:15** | **Talks** |  |
+| **10:15 – 10:45** | **Prof. Rosaria Simone** | TBA |
+| **10:45 – 11:15** | **Prof. Dimitris Karlis** | TBA |
 | **11:15 – 11:30** | *Break* |  |
-| **11:30 – 12:30** | **Talks** |  |
+| **11:30 – 12:00** | **Prof. Robert Gaunt** | TBA |
+| **12:00 – 12:30** | **Prof. Andrea Meilan** | TBA |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Sophia Loizidou** | [Arctan-skewing: a new skewing scheme on the hypertorus](abstracts/day1/sophia-loizidou.md#loizidou-abstract) |
 ```
@@ -99,11 +101,13 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 
 | Time | Event | Details |
 | :--- | :--- | :--- |
-| **09:00 – 09:45** | **Keynote Talk** |  |
+| **09:00 – 09:45** | **Prof. Bojana Rosić** (*Keynote*) | TBA |
 | **09:45 – 10:15** | *Coffee Break* |  |
-| **10:15 – 11:15** | **Talks** |  |
+| **10:15 – 10:45** | **Prof. Johann Guilleminot** | TBA |
+| **10:45 – 11:15** | **Prof. Amal Alghamdi** | TBA |
 | **11:15 – 11:30** | *Break* |  |
-| **11:30 – 12:30** | **Talks** |  |
+| **11:30 – 12:00** | **Prof. Jérémy Bleyer** | TBA |
+| **12:00 – 12:30** | **Viachslav Karnaev** | TBA |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Andrey Latyshev** | [Influence of surface imperfections on fracture nucleation in phase-field](abstracts/day4/andrey-latyshev/andrey-latyshev.md#latyshev-abstract) |
 | **15:00 – 15:30** | **Closing Ceremony & Farewell** | Concluding remarks and workshop closure |

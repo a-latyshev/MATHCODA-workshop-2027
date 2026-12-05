@@ -125,23 +125,24 @@ Titles and abstracts are still being collected. Speakers may consult the
 
 ::::{grid} 1 2 2 2
 
+:::{grid-item-card} Prof. Bojana Rosić
+**TU Wien, Austria**  
+*Keynote talk*
+:::
+
 :::{grid-item-card} Prof. Johann Guilleminot
 **Duke University, USA**
-:::
-
-:::{grid-item-card} Prof. Bojana Rosić
-**TU Wien, Austria**
-:::
-
-:::{grid-item-card} Prof. Jeremy Bleyer
-**École nationale des ponts et chaussées, France**
 :::
 
 :::{grid-item-card} Prof. Amal Alghamdi
 **King Fahd University of Petroleum & Minerals, Saudi Arabia**
 :::
 
-:::{grid-item-card} Dr. Viachslav Karnaev
+:::{grid-item-card} Prof. Jérémy Bleyer
+**École nationale des ponts et chaussées, France**
+:::
+
+:::{grid-item-card} Viachslav Karnaev
 **University of Basel, Switzerland**
 :::
 

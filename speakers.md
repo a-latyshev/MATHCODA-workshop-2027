@@ -59,7 +59,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 :::
 
 :::{grid-item-card} Prof. Marc Henry
-**Pennsylvania State University, USA**
+**Pennsylvania State University, USA**  
+[Read Abstract »](abstracts/day2/marc-henry.md#henry-abstract)
 :::
 
 :::{grid-item-card} Prof. Isaiah Andrews

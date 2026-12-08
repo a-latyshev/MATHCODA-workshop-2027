@@ -17,7 +17,7 @@ authors:
     orcid: 0009-0002-7512-0413
     corresponding: true
 bibliography:
-  - references.bib
+  - andrey-latyshev.bib
 ---
 
 (latyshev-abstract)=

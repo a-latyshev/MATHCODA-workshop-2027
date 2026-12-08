@@ -125,10 +125,9 @@ jupyter-book clean --all
 ├── speakers.md            # Keynote & invited speaker profiles
 ├── abstracts/             # Abstract pages and submission templates
 │   ├── day<N>/            # Day directories (day1, day2, day3, day4)
-│   │   └── <name>-<surname>/
-│   │       ├── <name>-<surname>.md   # MyST page (TOC title: <day>.<order> <Name> <Surname>)
-│   │       ├── references.bib        # (Optional) BibTeX citations
-│   │       └── src/                  # (Optional) Original source (.tex, etc.)
+│   │   ├── <name>-<surname>.md    # MyST abstract page
+│   │   ├── <name>-<surname>.bib   # (Optional) BibTeX citations
+│   │   └── <name>-<surname>.tex   # (Optional) Original source (.tex, .pdf, etc.)
 │   └── template.md        # Author submission template with LaTeX math support
 ├── practical-info.md      # Venue guide (Maison du Savoir), transit tips, and hotels
 ├── social.md              # Social programme

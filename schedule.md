@@ -82,11 +82,13 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 
 | Time | Event | Details |
 | :--- | :--- | :--- |
-| **09:00 – 09:45** | **Keynote Talk** |  |
+| **09:00 – 09:45** | **Prof. Bruno Loureiro** (*Keynote*) | TBA |
 | **09:45 – 10:15** | *Coffee Break* |  |
-| **10:15 – 11:15** | **Talks** |  |
+| **10:15 – 10:45** | **Prof. Mihai Nica** | TBA |
+| **10:45 – 11:15** | **Prof. Torben Sell** | TBA |
 | **11:15 – 11:30** | *Break* |  |
-| **11:30 – 12:30** | **Talks** |  |
+| **11:30 – 12:00** | **Prof. Stefano Favaro** | TBA |
+| **12:00 – 12:30** | **Eloy Mosig** | TBA |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Lucia Celli** | TBA |
 | **14:15 – 14:45** | **Luís da Maia** | TBA |
@@ -103,13 +105,13 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | :--- | :--- | :--- |
 | **09:00 – 09:45** | **Prof. Bojana Rosić** (*Keynote*) | TBA |
 | **09:45 – 10:15** | *Coffee Break* |  |
-| **10:15 – 10:45** | **Prof. Johann Guilleminot** | TBA |
+| **10:15 – 10:45** | **Prof. Johann Guilleminot** | [Stochastic modeling, efficient propagation, and sensitivity analysis of model-form and parametric uncertainties in computational models](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) |
 | **10:45 – 11:15** | **Prof. Amal Alghamdi** | TBA |
 | **11:15 – 11:30** | *Break* |  |
 | **11:30 – 12:00** | **Prof. Jérémy Bleyer** | TBA |
 | **12:00 – 12:30** | **Viachslav Karnaev** | TBA |
 | **12:30 – 13:45** | *Lunch Break* |  |
-| **13:45 – 14:15** | **Andrey Latyshev** | [Influence of surface imperfections on fracture nucleation in phase-field](abstracts/day4/andrey-latyshev/andrey-latyshev.md#latyshev-abstract) |
+| **13:45 – 14:15** | **Andrey Latyshev** | [Influence of surface imperfections on fracture nucleation in phase-field](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
 | **15:00 – 15:30** | **Closing Ceremony & Farewell** | Concluding remarks and workshop closure |
 ```
 

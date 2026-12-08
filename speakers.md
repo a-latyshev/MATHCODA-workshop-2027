@@ -88,21 +88,21 @@ Titles and abstracts are still being collected. Speakers may consult the
 
 ::::{grid} 1 2 2 2
 
-:::{grid-item-card} Prof. Bruno Loureiro 
+:::{grid-item-card} Prof. Bruno Loureiro
 **École Normale Supérieure (ENS), France**  
 *Keynote talk*
 :::
 
-:::{grid-item-card} Prof. Stefano Favaro
-**University of Turin, Italy**
+:::{grid-item-card} Prof. Mihai Nica
+**University of Guelph, Canada**
 :::
 
 :::{grid-item-card} Prof. Torben Sell
 **University of Edinburgh, UK**
 :::
 
-:::{grid-item-card} Prof. Mihai Nica
-**University of Guelph, Canada**
+:::{grid-item-card} Prof. Stefano Favaro
+**University of Turin, Italy**
 :::
 
 :::{grid-item-card} Eloy Mosig
@@ -131,7 +131,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 :::
 
 :::{grid-item-card} Prof. Johann Guilleminot
-**Duke University, USA**
+**Duke University, USA**  
+[Read Abstract »](abstracts/day4/johann-guilleminot.md#guilleminot-abstract)
 :::
 
 :::{grid-item-card} Prof. Amal Alghamdi
@@ -148,7 +149,7 @@ Titles and abstracts are still being collected. Speakers may consult the
 
 :::{grid-item-card} Andrey Latyshev
 **University of Luxembourg & Sorbonne Université, France**  
-[Read Abstract »](abstracts/day4/andrey-latyshev/andrey-latyshev.md#latyshev-abstract)
+[Read Abstract »](abstracts/day4/andrey-latyshev.md#latyshev-abstract)
 :::
 
 ::::

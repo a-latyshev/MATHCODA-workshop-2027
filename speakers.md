@@ -58,26 +58,26 @@ Titles and abstracts are still being collected. Speakers may consult the
 **Universitat Pompeu Fabra, Spain**
 :::
 
-:::{grid-item-card} Prof. Marc Henry
-**Pennsylvania State University, USA**  
-[Read Abstract »](abstracts/day2/marc-henry.md#henry-abstract)
-:::
-
 :::{grid-item-card} Prof. Isaiah Andrews
 **Massachusetts Institute of Technology (MIT), USA**
 :::
 
-:::{grid-item-card} Prof. Mathieu Rosenbaum
-**École Polytechnique, France**
+:::{grid-item-card} Ali Atabaigialami
+**University of Luxembourg, Luxembourg**  
+[Read Abstract »](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract)
+:::
+
+:::{grid-item-card} Prof. Marc Henry
+**Pennsylvania State University, USA**  
+[Read Abstract »](abstracts/day2/marc-henry.md#henry-abstract)
 :::
 
 :::{grid-item-card} Francisco Pina
 **University of Luxembourg, Luxembourg**
 :::
 
-:::{grid-item-card} Ali Atabaigialami
-**University of Luxembourg, Luxembourg**  
-[Read Abstract »](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract)
+:::{grid-item-card} Prof. Mathieu Rosenbaum
+**École Polytechnique, France**
 :::
 
 ::::
@@ -143,8 +143,9 @@ Titles and abstracts are still being collected. Speakers may consult the
 **École nationale des ponts et chaussées, France**
 :::
 
-:::{grid-item-card} Viachslav Karnaev
-**University of Basel, Switzerland**
+:::{grid-item-card} Viacheslav Karnaev
+**University of Basel, Switzerland**  
+[Read Abstract »](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract)
 :::
 
 :::{grid-item-card} Andrey Latyshev

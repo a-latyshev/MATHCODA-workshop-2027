@@ -62,14 +62,16 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 
 | Time | Event | Details |
 | :--- | :--- | :--- |
-| **09:00 – 09:45** | **Keynote Talk** |  |
+| **09:00 – 09:45** | **Prof. Victor Chernozhukov** (*Keynote*) | TBA |
 | **09:45 – 10:15** | *Coffee Break* |  |
-| **10:15 – 11:15** | **Talks** |  |
+| **10:15 – 10:45** | **Prof. Chiara Amorino** | TBA |
+| **10:45 – 11:15** | **Prof. Isaiah Andrews** | TBA |
 | **11:15 – 11:30** | *Break* |  |
-| **11:30 – 12:30** | **Talks** |  |
+| **11:30 – 12:00** | **Ali Atabaigialami** | [Generalized Empirical Saddlepoint Estimators](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) |
+| **12:00 – 12:30** | **Prof. Marc Henry** | [Combining revealed and stated preference data](abstracts/day2/marc-henry.md#henry-abstract) |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Francisco Pina** | TBA |
-| **14:15 – 14:45** | **Ali Atabaigialami** | [Generalized Empirical Saddlepoint Estimators](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) |
+| **14:15 – 14:45** | **Prof. Mathieu Rosenbaum** | TBA |
 | **15:09 – 15:47** | Train to Mudam | Direct RE 414 · Belval-Université → Pfaffenthal-Kirchberg |
 | **16:00 – 17:30** | Guided visit | Mudam |
 ```
@@ -109,7 +111,7 @@ Use the tabs below to view the daily structure. Talk titles and speaker assignme
 | **10:45 – 11:15** | **Prof. Amal Alghamdi** | TBA |
 | **11:15 – 11:30** | *Break* |  |
 | **11:30 – 12:00** | **Prof. Jérémy Bleyer** | TBA |
-| **12:00 – 12:30** | **Viachslav Karnaev** | TBA |
+| **12:00 – 12:30** | **Viacheslav Karnaev** | [Shape Optimization under Uncertainty in Thermoelasticity](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Andrey Latyshev** | [Influence of surface imperfections on fracture nucleation in phase-field](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
 | **15:00 – 15:30** | **Closing Ceremony & Farewell** | Concluding remarks and workshop closure |

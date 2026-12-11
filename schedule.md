@@ -75,7 +75,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 | **12:30 – 13:30** | *Lunch Break* |  |
 | **13:30 – 14:00** | **Francisco Pina** | TBA |
 | **14:00 – 14:30** | **Prof. Mathieu Rosenbaum** | TBA |
-| **15:09 – 15:47** | Train to Mudam | Direct RE 414 · Belval-Université → Pfaffenthal-Kirchberg |
+| **15:09 – 15:47** | Train to Mudam | [Direct RE 414 · Belval-Université → Pfaffenthal-Kirchberg](social.md#mudam-train) |
 | **16:00 – 17:30** | Guided visit | Mudam |
 ```
 

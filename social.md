@@ -10,7 +10,7 @@ description: Social programme for MATHCODA 2027
 **Tuesday, 26 January 2027, 16:00–17:30**
 
 [Mudam](https://www.mudam.com/) (Musée d’Art Moderne Grand-Duc Jean) is
-Luxembourg’s museum of contemporary art. I. M. Pei designed the museum building
+Luxembourg’s museum of contemporary art. [I. M. Pei](https://en.wikipedia.org/wiki/I._M._Pei) designed the museum building
 in Park Dräi Eechelen in Luxembourg City.
 
 (mudam-train)=

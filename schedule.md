@@ -17,19 +17,20 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 | :--- | :--- | :--- | :--- | :--- |
 | **08:00–08:45** | Registration & Welcome Coffee | - | - | - |
 | **08:45–09:00** | **Opening Ceremony** | - | - | - |
-| **09:00–09:45** | Keynote Talk | Keynote Talk | Keynote Talk | Keynote Talk |
+| **09:00–09:45** | Kent (Keynote) | Chernozhukov (Keynote) | Loureiro (Keynote) | Rosić (Keynote) |
 | **09:45–10:15** | *Coffee Break* | *Coffee Break* | *Coffee Break* | *Coffee Break* |
-| **10:15–11:15** | 2 Talks | 2 Talks | 2 Talks | 2 Talks |
+| **10:15–11:15** | Simone / Karlis | Amorino / Andrews | Nica / Sell | [Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) / Alghamdi |
 | **11:15–11:30** | *Break* | *Break* | *Break* | *Break* |
-| **11:30–12:30** | 2 Talks | 2 Talks | 2 Talks | 2 Talks |
+| **11:30–12:30** | Gaunt / Meilan | [Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) / [Henry](abstracts/day2/marc-henry.md#henry-abstract) | Favaro / Mosig | Bleyer / [Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
 | **12:30–13:45** | *Lunch Break* | *Lunch Break* | *Lunch Break* | *Lunch Break* |
-| **13:45–14:15** | 1 Talk | 1 Talk | 1 Talk | 1 Talk |
-| **14:15–14:45** | - | 1 Talk | 1 Talk | **Closing Ceremony** |
+| **13:45–14:15** | [Loizidou](abstracts/day1/sophia-loizidou.md#loizidou-abstract) | Pina | Celli | [Latyshev](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
+| **14:15–14:45** | - | Rosenbaum | da Maia | - |
+| **15:00–15:30** | - | - | - | **Closing Ceremony & Farewell** |
 | **Social** | - | [15:09 train](social.md#mudam-train) · [16:00 Mudam visit](social.md#mudam-visit) | [19:30 Workshop dinner](social.md#conference-dinner) | - |
 
 ## Detailed Daily Timetable
 
-Use the tabs below to view the daily structure. Talk titles and speaker assignments will be published once the programme is finalised.
+The draft timetable follows the order on the [Speakers page](speakers.md). Talk titles marked TBA will be added as they become available.
 
 ````{tab-set}
 

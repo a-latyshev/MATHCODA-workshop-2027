@@ -60,7 +60,7 @@ The scientific programme is structured into four focused scientific tracks:
 [View Day 2 timetable »](schedule.md#day-2)
 :::
 
-:::{grid-item-card} Day 3: Probability
+:::{grid-item-card} Day 3: Mathematics for Machine Learning
 **Wednesday, 27 January 2027**  
 *Coordinators: Luís da Maia & Lucia Celli*
 +++

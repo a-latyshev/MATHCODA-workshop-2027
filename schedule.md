@@ -13,7 +13,7 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 
 ## Week at a Glance
 
-| Time | Monday, 25 Jan (Statistical Inference and Modelling) | Tuesday, 26 Jan (Economics and Stochastic Processes) | Wednesday, 27 Jan (Probability) | Thursday, 28 Jan (Uncertainty in Mechanics) |
+| Time | Monday, 25 Jan (Statistical Inference and Modelling) | Tuesday, 26 Jan (Economics and Stochastic Processes) | Wednesday, 27 Jan (Mathematics for Machine Learning) | Thursday, 28 Jan (Uncertainty in Mechanics) |
 | :--- | :--- | :--- | :--- | :--- |
 | **08:00–08:45** | Registration & Welcome Coffee | - | - | - |
 | **08:45–09:00** | **Opening Ceremony** | - | - | - |
@@ -81,7 +81,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 
 ```{tab-item} Day 3: Wednesday, 27 Jan
 :label: day-3
-**Day 3: Probability**  
+**Day 3: Mathematics for Machine Learning**  
 *Date*: Wednesday, 27 January 2027  
 *Coordinators*: Luís da Maia & Lucia Celli
 

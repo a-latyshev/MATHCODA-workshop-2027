@@ -84,7 +84,7 @@ Titles and abstracts are still being collected. Speakers may consult the
 
 ---
 
-## Day 3: Probability
+## Day 3: Mathematics for Machine Learning
 
 ::::{grid} 1 2 2 2
 

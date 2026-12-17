@@ -1,0 +1,68 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\usepackage{cite}
+
+% Needs LaTeX 2019 or newer. Writes the .bib out at compile time
+\begin{filecontents}[overwrite]{references.bib}
+	@article{AMT2026tensor,
+		title   = {Quantitative {G}aussian-Process limits of Tensor Programs},
+		author  = {Agazzi, Andrea and Mosig Garc{\'\i}a, Eloy and Trevisan, Dario},
+		journal = {arXiv preprint arXiv:2607.06290},
+		year    = {2026}
+	}
+\end{filecontents}
+
+\title{How Fast Do Wide Networks Become Gaussian?\\
+	Quantitative Limits of Tensor Programs from Initialization to Training}
+
+% Speaker only, with affiliation, email, and optional ORCID
+\author{
+	Eloy Mosig Garc\'{\i}a\\
+	\textit{Department of Mathematics, Universit\`a di Pisa, Italy}\\
+	\texttt{eloy.mosig@phd.unipi.it}\\
+	ORCID: 0000-0000-0000-0000
+}
+
+\begin{document}
+	
+	\maketitle
+	
+	\begin{abstract}
+		Tensor programs express essentially every neural architecture as a composition
+		of random matrix multiplications and coordinatewise nonlinearities. This
+		includes feed-forward, recurrent and attention-based networks, with weight
+		sharing. The framework identifies the infinite-width limits of these
+		architectures, but gives no rates. In this talk I present a quantitative theory
+		of these limits, from initialization to training.
+		
+		At initialization, we consider programs that contain both the forward pass and
+		the backward passes, in which the same Gaussian matrices act from one side to define the hidden states and from the other
+		side to propagate gradients. We
+		construct a coupling between the finite-width tensor program and its Gaussian limit
+		in which all suitably normalized forward and backward variables are jointly
+		within $C\sum_m m^{-1/2}$ in $L^p$, the sum running over the hidden widths.
+		This rate is optimal, and it carries over to the empirical kernels and to the
+		neural tangent kernel at initialization.
+		
+		We then consider $T$ steps of gradient descent in the NTK parametrization. Let
+		$N$ be the smallest hidden width, let $y_t$ be the output of the trained
+		network, and let $\bar y_t$ follow the limiting kernel dynamics started from
+		the Gaussian initial outputs. We prove
+		\begin{equation}
+			\Bigl\|\max_{t\le T}\max_{x\in\mathcal X}\,\bigl|y_t(x)-\bar y_t(x)\bigr|\Bigr\|_{L^p}
+			\le C\sqrt{\frac{\log N}{N}},
+		\end{equation}
+		jointly over a finite set of inputs $\mathcal X$. Along the trajectory, the
+		hidden variables and the tangent kernel stay within the same distance of their
+		limits at initialization. The result holds for every architecture expressible
+		as a tensor program whose activations have bounded and Lipschitz derivatives.
+		Up to a logarithm, training therefore preserves the rate of initialization.
+		
+		Joint work with Andrea Agazzi (Universit\"at Bern, Switzerland) and Dario
+		Trevisan (Universit\`a di Pisa, Italy).
+	\end{abstract}
+	
+	%\bibliographystyle{plain}
+	%\bibliography{references}
+	
+\end{document}

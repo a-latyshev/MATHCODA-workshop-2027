@@ -21,7 +21,7 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 | **09:45–10:15** | *Coffee Break* | *Coffee Break* | *Coffee Break* | *Coffee Break* |
 | **10:15–11:15** | Simone / Karlis | Amorino / Andrews | Nica / Sell | [Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) / Alghamdi |
 | **11:15–11:30** | *Break* | *Break* | *Break* | *Break* |
-| **11:30–12:30** | Gaunt / Meilan | [Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) / [Henry](abstracts/day2/marc-henry.md#henry-abstract) | Favaro / Mosig | Bleyer / [Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
+| **11:30–12:30** | Gaunt / Meilan | [Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) / [Henry](abstracts/day2/marc-henry.md#henry-abstract) | Favaro / [Mosig](abstracts/day3/eloy-mosig.md#mosig-abstract) | Bleyer / [Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
 | **12:30–13:45** | *Lunch Break* | *Lunch Break (until 13:30)* | *Lunch Break* | *Lunch Break* |
 | **13:30–14:00** | - | Pina | - | - |
 | **13:45–14:15** | [Loizidou](abstracts/day1/sophia-loizidou.md#loizidou-abstract) | - | Celli | [Latyshev](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
@@ -93,7 +93,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 | **10:45 – 11:15** | **Prof. Torben Sell** | TBA |
 | **11:15 – 11:30** | *Break* |  |
 | **11:30 – 12:00** | **Prof. Stefano Favaro** | TBA |
-| **12:00 – 12:30** | **Eloy Mosig** | TBA |
+| **12:00 – 12:30** | **Eloy Mosig** | [How Fast Do Wide Networks Become Gaussian? Quantitative Limits of Tensor Programs from Initialization to Training](abstracts/day3/eloy-mosig.md#mosig-abstract) |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Lucia Celli** | TBA |
 | **14:15 – 14:45** | **Luís da Maia** | TBA |

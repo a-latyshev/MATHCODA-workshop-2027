@@ -106,7 +106,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 :::
 
 :::{grid-item-card} Eloy Mosig
-**University of Pisa, Italy**
+**University of Pisa, Italy**  
+[Read Abstract »](abstracts/day3/eloy-mosig.md#mosig-abstract)
 :::
 
 :::{grid-item-card} Lucia Celli

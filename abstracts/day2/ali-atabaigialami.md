@@ -1,47 +1,48 @@
 ---
-title: "Generalized Empirical Saddlepoint Estimators"
-short_title: GESP Estimators
+title: "Generalized ESP Estimators"
+short_title: Generalized ESP Estimators
 description: Scientific abstract and presentation overview for MATHCODA Workshop 2027 by Ali Atabaigi.
 affiliations:
   - id: unilu
     name: University of Luxembourg
-    department: Department of Finance
+    department: Faculty of Law, Economics and Finance
 authors:
   - name: Ali Atabaigi
     email: ali.atabaigi@uni.lu
     affiliations:
       - unilu
     corresponding: true
+keywords:
+  - Variance Penalization
+  - Shrinkage
+  - Empirical Saddlepoint Approximation
+  - GMM
+  - Generalized Empirical Likelihood
+  - Schmetterer–Jennrich lemma
+  - Stochastic Taylor–Lagrange Expansions
+  - Measurability and Existence of Estimators
+  - Empirical Consumption-Based Asset Pricing
 ---
 
 (atabaigi-abstract)=
-# Generalized Empirical Saddlepoint Estimators
+# Generalized ESP Estimators
 
-Moment-based estimators such as the generalized method of moments (GMM) and
-generalized empirical likelihood (GEL) estimators can be unstable in finite
-samples, limiting their reliability in empirical applications. We introduce a
-new class of moment-based estimators designed to improve stability while
-preserving the familiar structure of GEL methods. These estimators can be
-interpreted as GEL estimators shrunk toward parameter values associated with
-lower estimated implied variance. Because the shrinkage arises from a
-generalized empirical saddlepoint approximation, we call them generalized
-empirical saddlepoint (GESP) estimators.
+We introduce generalized empirical saddlepoint (GESP) estimators to reduce the
+instability that can arise in generalized method of moments (GMM) and
+generalized empirical likelihood (GEL) estimation. GESP estimators maximize
+generalizations of the empirical saddlepoint approximation that accommodate
+overidentified moment conditions and a broad class of tilting functions. We show
+that, for each tilting function, the GESP estimator shrinks the corresponding
+GEL estimator toward parameter values with lower implied estimated variance. We
+establish the existence, consistency, and asymptotic normality of GESP
+estimators, and derive associated test statistics and their geometric
+interpretations. Along the way, we also prove several results of independent
+interest, including a generalization of the Schmetterer–Jennrich lemma, a
+uniform law of large numbers for locally tilted data, as well as the existence
+and measurability of GEL estimators. An empirical application to
+consumption-based asset pricing illustrates how GESP estimation can improve
+stability.
 
-We establish the existence, consistency, and asymptotic normality of GESP
-estimators and derive associated specification and hypothesis tests. The
-analysis also yields several results of independent methodological interest.
-These include a generalization of the Schmetterer–Jennrich lemma suitable for
-stochastic expansions with random arguments and sample-size-dependent parameter
-sets, a uniform law of large numbers for locally tilted observations, and
-existence and measurability results for GEL and GESP estimators. Together, these
-results provide a rigorous foundation for saddlepoint-based estimation under
-general moment restrictions.
+Joint work with Benjamin Holcblat (University of Luxembourg, Luxembourg) and Fallaw Sowell (Carnegie Mellon University, USA).
 
-We illustrate the method in a consumption-based asset-pricing application. The
-empirical results show that GESP estimators can deliver more stable estimates
-than conventional GMM and GEL procedures while retaining their moment-based
-interpretation. The proposed framework therefore offers a practical and
-theoretically grounded approach to reducing instability in moment-condition
-models.
-
-Joint work with Benjamin Holcblat (University of Luxembourg, Luxembourg) and Fallaw Sowell (Carnegie Mellon University, United States).
+*Keywords*: Variance Penalization; Shrinkage; Empirical Saddlepoint Approximation; GMM; Generalized Empirical Likelihood; Schmetterer–Jennrich lemma; Stochastic Taylor–Lagrange Expansions; Measurability and Existence of Estimators; Empirical Consumption-Based Asset Pricing.

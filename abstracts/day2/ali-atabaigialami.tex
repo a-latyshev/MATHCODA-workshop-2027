@@ -1,47 +1,46 @@
 \documentclass{article}
 \usepackage{amsmath,amssymb}
 \usepackage{cite}
-\title{Generalized Empirical Saddlepoint Estimators}
-% Speaker only
+
+% Needs LaTeX 2019 or newer. Writes the .bib file at compile time.
+\begin{filecontents}[overwrite]{references.bib}
+@article{holcblatSowell2022,
+  author  = {Holcblat, Benjamin and Sowell, Fallaw},
+  title   = {The empirical saddlepoint estimator},
+  journal = {Electronic Journal of Statistics},
+  year    = {2022}
+}
+\end{filecontents}
+
+\title{Generalized ESP Estimators}
+
 \author{
   Ali Atabaigi\\
-  \textit{Department of Finance, University of Luxembourg, Luxembourg}\\
+  \textit{Faculty of Law, Economics and Finance}\\
+  \textit{University of Luxembourg, Luxembourg}\\
   \texttt{ali.atabaigi@uni.lu}
-  %\\ ORCID: 0000-0000-0000-0000
 }
+
+\date{}
+
 \begin{document}
+
 \maketitle
+
 \begin{abstract}
-Moment-based estimators such as the generalized method of moments
-(GMM) and generalized empirical likelihood (GEL) estimators can be
-unstable in finite samples, limiting their reliability in empirical
-applications. We introduce a new class of moment-based estimators
-designed to improve stability while preserving the familiar structure
-of GEL methods. These estimators can be interpreted as GEL estimators
-shrunk toward parameter values associated with lower estimated implied
-variance. Because the shrinkage arises from a generalized empirical
-saddlepoint approximation, we call them generalized empirical
-saddlepoint (GESP) estimators.
-We establish the existence, consistency, and asymptotic normality of
-GESP estimators and derive associated specification and hypothesis
-tests. The analysis also yields several results of independent
-methodological interest. These include a generalization of the
-Schmetterer--Jennrich lemma suitable for stochastic expansions with
-random arguments and sample-size-dependent parameter sets, a uniform
-law of large numbers for locally tilted observations, and existence
-and measurability results for GEL and GESP estimators. Together, these
-results provide a rigorous foundation for saddlepoint-based estimation
-under general moment restrictions.
-We illustrate the method in a consumption-based asset-pricing
-application. The empirical results show that GESP estimators can
-deliver more stable estimates than conventional GMM and GEL procedures
-while retaining their moment-based interpretation. The proposed
-framework therefore offers a practical and theoretically grounded
-approach to reducing instability in moment-condition models.
+We introduce generalized empirical saddlepoint (GESP) estimators to reduce the instability that can arise in generalized method of moments (GMM) and generalized empirical likelihood (GEL) estimation. GESP estimators maximize generalizations of the empirical saddlepoint approximation that accommodate overidentified moment conditions and a broad class of tilting functions. We show that, for each tilting function, the GESP estimator shrinks the corresponding GEL estimator toward parameter values with lower implied estimated variance. We establish the existence, consistency, and asymptotic normality of GESP estimators, and derive associated test statistics and their geometric interpretations. Along the way, we also prove several results of independent interest, including a generalization of the Schmetterer-Jennrich lemma, a uniform law of large number for locally tilted data, as well as the existence and measurability of GEL estimators. An empirical application to consumption-based asset pricing illustrates how GESP estimation can improve stability.
+
 \medskip
 \noindent
-Joint work with Benjamin Holcblat
-(University of Luxembourg, Luxembourg) and Fallaw Sowell
-(Carnegie Mellon University, United States).
+Joint work with Benjamin Holcblat (University of Luxembourg,
+Luxembourg) and Fallaw Sowell (Carnegie Mellon University, USA).
+
+\medskip
+{\noindent \textit{Keywords}: Variance Penalization; Shrinkage; Empirical Saddlepoint Approximation;  GMM; Generalized Empirical Likelihood; Schmetterer-Jennrich lemma; Stochastic Taylor-Lagrange Expansions; Measurability and Existence of Estimators;  Empirical Consumption-Based Asset Pricing.}
 \end{abstract}
+
+% Uncomment these lines if a \cite command is added.
+% \bibliographystyle{plain}
+% \bibliography{references}
+
 \end{document}

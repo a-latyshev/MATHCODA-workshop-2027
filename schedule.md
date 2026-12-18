@@ -70,7 +70,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 | **10:15 – 10:45** | **Prof. Chiara Amorino** | TBA |
 | **10:45 – 11:15** | **Prof. Isaiah Andrews** | TBA |
 | **11:15 – 11:30** | *Break* |  |
-| **11:30 – 12:00** | **Ali Atabaigialami** | [Generalized Empirical Saddlepoint Estimators](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) |
+| **11:30 – 12:00** | **Ali Atabaigialami** | [Generalized ESP Estimators](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) |
 | **12:00 – 12:30** | **Prof. Marc Henry** | [Combining revealed and stated preference data](abstracts/day2/marc-henry.md#henry-abstract) |
 | **12:30 – 13:30** | *Lunch Break* |  |
 | **13:30 – 14:00** | **Francisco Pina** | TBA |

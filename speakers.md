@@ -141,7 +141,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 :::
 
 :::{grid-item-card} Prof. Jérémy Bleyer
-**École nationale des ponts et chaussées, France**
+**École nationale des ponts et chaussées, France**  
+[Read Abstract »](abstracts/day4/jeremy-bleyer.md#bleyer-abstract)
 :::
 
 :::{grid-item-card} Viacheslav Karnaev

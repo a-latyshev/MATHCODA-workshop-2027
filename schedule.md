@@ -21,7 +21,7 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 | **09:45–10:15** | *Coffee Break* | *Coffee Break* | *Coffee Break* | *Coffee Break* |
 | **10:15–11:15** | Simone / Karlis | Amorino / Andrews | Nica / Sell | [Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) / Alghamdi |
 | **11:15–11:30** | *Break* | *Break* | *Break* | *Break* |
-| **11:30–12:30** | Gaunt / Meilan | [Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) / [Henry](abstracts/day2/marc-henry.md#henry-abstract) | Favaro / [Mosig](abstracts/day3/eloy-mosig.md#mosig-abstract) | Bleyer / [Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
+| **11:30–12:30** | Gaunt / Meilan | [Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) / [Henry](abstracts/day2/marc-henry.md#henry-abstract) | Favaro / [Mosig](abstracts/day3/eloy-mosig.md#mosig-abstract) | [Bleyer](abstracts/day4/jeremy-bleyer.md#bleyer-abstract) / [Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
 | **12:30–13:45** | *Lunch Break* | *Lunch Break (until 13:30)* | *Lunch Break* | *Lunch Break* |
 | **13:30–14:00** | - | Pina | - | - |
 | **13:45–14:15** | [Loizidou](abstracts/day1/sophia-loizidou.md#loizidou-abstract) | - | Celli | [Latyshev](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
@@ -113,7 +113,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 | **10:15 – 10:45** | **Prof. Johann Guilleminot** | [Stochastic modeling, efficient propagation, and sensitivity analysis of model-form and parametric uncertainties in computational models](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) |
 | **10:45 – 11:15** | **Prof. Amal Alghamdi** | TBA |
 | **11:15 – 11:30** | *Break* |  |
-| **11:30 – 12:00** | **Prof. Jérémy Bleyer** | TBA |
+| **11:30 – 12:00** | **Prof. Jérémy Bleyer** | [Risk-averse estimates of effective material behavior through convex duality](abstracts/day4/jeremy-bleyer.md#bleyer-abstract) |
 | **12:00 – 12:30** | **Viacheslav Karnaev** | [Shape Optimization under Uncertainty in Thermoelasticity](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
 | **12:30 – 13:45** | *Lunch Break* |  |
 | **13:45 – 14:15** | **Andrey Latyshev** | [Influence of surface imperfections on fracture nucleation in phase-field](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |

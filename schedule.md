@@ -116,7 +116,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 | **11:30 – 12:00** | **Prof. Jérémy Bleyer** | [Risk-averse estimates of effective material behavior through convex duality](abstracts/day4/jeremy-bleyer.md#bleyer-abstract) |
 | **12:00 – 12:30** | **Viacheslav Karnaev** | [Shape Optimization under Uncertainty in Thermoelasticity](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
 | **12:30 – 13:45** | *Lunch Break* |  |
-| **13:45 – 14:15** | **Andrey Latyshev** | [Influence of surface imperfections on fracture nucleation in phase-field](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
+| **13:45 – 14:15** | **Andrey Latyshev** | [Influence of stochastic surface imperfections on fracture nucleation in variational phase-field](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
 | **15:00 – 15:30** | **Closing Ceremony & Farewell** | Concluding remarks and workshop closure |
 ```
 

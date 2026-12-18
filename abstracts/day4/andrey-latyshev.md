@@ -8,6 +8,7 @@ affiliations:
     department: Department of Engineering
   - id: sorbonne
     name: Sorbonne Université
+    department: Institut Jean Le Rond d'Alembert
 authors:
   - name: Andrey Latyshev
     email: andrey.latyshev@uni.lu
@@ -34,13 +35,13 @@ overestimations of the true failure load.
 In this work, we investigate the influence of surface imperfections on fracture
 nucleation using the variational phase-field approach
 {cite:p}`bourdinVariational2008,tanneCrack2018`, wherein crack onset emerges
-naturally as an energetic instability without invoking ad-hoc nucleation
+naturally as an energetic instability without invoking ad hoc nucleation
 criteria. Inspired by the multi-scale nature of surface roughness, we examine a
-stochastic surface modelled as a stationary Gaussian random field with Matérn
+stochastic surface modeled as a stationary Gaussian random field with Matérn
 covariance {cite:p}`maternSpatialVariation1960,khristenkoAnalysis2018`:
 
 $$
-C_{\nu}(r) = R_q^2 \frac{2^{1-\nu}}{\Gamma(\nu)} \left( \frac{\sqrt{2\nu}}{\ell_\text{corr}}r \right)^{\nu} K_{\nu}\left( \frac{\sqrt{2\nu}}{\ell_\text{corr}}r \right),
+C_{\nu}(r) = R_q^2 \frac{2^{1-\nu}}{\Gamma(\nu)} \left( \frac{\sqrt{2\nu}}{\ell_\text{corr}}r \right)^{\nu} K_{\nu}\left( \frac{\sqrt{2\nu}}{\ell_\text{corr}}r \right).
 $$
 
 Within this unified computational framework, we address two fundamental
@@ -56,7 +57,7 @@ principle. We demonstrate that this critical flaw is universally governed by the
 ratio between the defect root radius of curvature and the internal material
 length scale, in the case of sufficiently smooth surfaces. This stochastic
 analysis establishes a rigorous foundation for incorporating more realistic
-surface roughness into predictive fracture modelling.
+surface roughness into predictive fracture modeling.
 
 Joint work with Jack S. Hale (University of Luxembourg, Luxembourg) and Corrado Maurini (Sorbonne Université, France).
 

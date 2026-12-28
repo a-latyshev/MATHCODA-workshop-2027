@@ -137,7 +137,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 :::
 
 :::{grid-item-card} Prof. Amal Alghamdi
-**King Fahd University of Petroleum & Minerals, Saudi Arabia**
+**King Fahd University of Petroleum & Minerals, Saudi Arabia**  
+[Read Abstract »](abstracts/day4/amal-alghamdi.md#alghamdi-abstract)
 :::
 
 :::{grid-item-card} Prof. Jérémy Bleyer

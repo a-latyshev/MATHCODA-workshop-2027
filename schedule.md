@@ -19,7 +19,7 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 | **08:45–09:00** | **Opening Ceremony** | - | - | - |
 | **09:00–09:45** | Kent (Keynote) | Chernozhukov (Keynote) | Loureiro (Keynote) | Rosić (Keynote) |
 | **09:45–10:15** | *Coffee Break* | *Coffee Break* | *Coffee Break* | *Coffee Break* |
-| **10:15–11:15** | Simone / Karlis | Amorino / Andrews | Nica / Sell | [Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) / Alghamdi |
+| **10:15–11:15** | Simone / Karlis | Amorino / Andrews | Nica / Sell | [Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) / [Alghamdi](abstracts/day4/amal-alghamdi.md#alghamdi-abstract) |
 | **11:15–11:30** | *Break* | *Break* | *Break* | *Break* |
 | **11:30–12:30** | Gaunt / Meilan | [Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) / [Henry](abstracts/day2/marc-henry.md#henry-abstract) | Favaro / [Mosig](abstracts/day3/eloy-mosig.md#mosig-abstract) | [Bleyer](abstracts/day4/jeremy-bleyer.md#bleyer-abstract) / [Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
 | **12:30–13:45** | *Lunch Break* | *Lunch Break (until 13:30)* | *Lunch Break* | *Lunch Break* |
@@ -111,7 +111,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 | **09:00 – 09:45** | **Prof. Bojana Rosić** (*Keynote*) | TBA |
 | **09:45 – 10:15** | *Coffee Break* |  |
 | **10:15 – 10:45** | **Prof. Johann Guilleminot** | [Stochastic modeling, efficient propagation, and sensitivity analysis of model-form and parametric uncertainties in computational models](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) |
-| **10:45 – 11:15** | **Prof. Amal Alghamdi** | TBA |
+| **10:45 – 11:15** | **Prof. Amal Alghamdi** | [Bayesian inference of transport model in the cochlear aqueduct using CUQIpy](abstracts/day4/amal-alghamdi.md#alghamdi-abstract) |
 | **11:15 – 11:30** | *Break* |  |
 | **11:30 – 12:00** | **Prof. Jérémy Bleyer** | [Risk-averse estimates of effective material behavior through convex duality](abstracts/day4/jeremy-bleyer.md#bleyer-abstract) |
 | **12:00 – 12:30** | **Viacheslav Karnaev** | [Shape Optimization under Uncertainty in Thermoelasticity](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |

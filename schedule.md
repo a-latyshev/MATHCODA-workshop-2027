@@ -17,7 +17,7 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 | :--- | :--- | :--- | :--- | :--- |
 | **08:00–08:45** | Registration & Welcome Coffee | - | - | - |
 | **08:45–09:00** | **Opening Ceremony** | - | - | - |
-| **09:00–09:45** | Kent (Keynote) | Chernozhukov (Keynote) | Loureiro (Keynote) | Rosić (Keynote) |
+| **09:00–09:45** | Kent (Keynote) | Chernozhukov (Keynote) | Loureiro (Keynote) | [Rosić](abstracts/day4/bojana-rosic.md#rosic-abstract) (Keynote) |
 | **09:45–10:15** | *Coffee Break* | *Coffee Break* | *Coffee Break* | *Coffee Break* |
 | **10:15–11:15** | Simone / Karlis | Amorino / Andrews | Nica / Sell | [Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) / [Alghamdi](abstracts/day4/amal-alghamdi.md#alghamdi-abstract) |
 | **11:15–11:30** | *Break* | *Break* | *Break* | *Break* |
@@ -108,7 +108,7 @@ The draft timetable follows the order on the [Speakers page](speakers.md). Talk 
 
 | Time | Event | Details |
 | :--- | :--- | :--- |
-| **09:00 – 09:45** | **Prof. Bojana Rosić** (*Keynote*) | TBA |
+| **09:00 – 09:45** | **Prof. Bojana Rosić** (*Keynote*) | [Probabilistic modelling and learning of nonlinear mechanical behavior](abstracts/day4/bojana-rosic.md#rosic-abstract) |
 | **09:45 – 10:15** | *Coffee Break* |  |
 | **10:15 – 10:45** | **Prof. Johann Guilleminot** | [Stochastic modeling, efficient propagation, and sensitivity analysis of model-form and parametric uncertainties in computational models](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) |
 | **10:45 – 11:15** | **Prof. Amal Alghamdi** | [Bayesian inference of transport model in the cochlear aqueduct using CUQIpy](abstracts/day4/amal-alghamdi.md#alghamdi-abstract) |

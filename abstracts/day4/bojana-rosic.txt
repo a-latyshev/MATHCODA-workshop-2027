@@ -1,0 +1,44 @@
+TITLE:
+Probabilistic modelling and learning of nonlinear mechanical behavior
+
+SPEAKER:
+Bojana Rosic
+  - Affiliation: Digital Engineering, Faculty of Mechanical and Industrial Engineering, TU Wien, Vienna
+  - Email: bojana.rosic@tuwien.ac.at
+  - ORCID: 0000-0002-1867-2353
+
+ABSTRACT:
+Nonlinear mechanical behaviour of materials is subject to epistemic uncertainties arising from incomplete knowledge of the constitutive laws governing stress–strain relationships, material symmetry, relationships between constitutive parameters, and the evolution of internal variables. Their probabilistic modelling presents several fundamental challenges. Material symmetry, particularly when describing anisotropic and heterogeneous material behaviour, requires probability distributions that respect the underlying manifold structure, often in high-dimensional spaces. Furthermore, modelling dependencies between constitutive parameters and the evolution of internal variables calls for physically interpretable and mathematically consistent probabilistic representations. Propagating these uncertainties through stochastic variational inequalities is also both mathetaically and computationally challenging, particularly when the resulting material states exhibit multimodal probability distributions.
+In this talk, these challenges will be addressed within a unified framework using Bayesian probability theory. First, the modelling of constitutive behaviour will be discussed using manifold based stochastic tensor-valued random variables and random fields, providing a probabilistic description of material symmetry, constitutive parameters, and internal variables. Second, uncertainty propagation through stochastic variational inequalities will be considered using both model-free approaches and model-based method with the special attention to surrogate modelling in a form of neural networks. Finally, the identification of unknown constitutive relationships from experimental data will be addressed within a Bayesian framework, using an approximate sparse Bayes rule to construct and update probabilistic constitutive models.
+
+@article{shivanand2026stochastic,
+  title = {Stochastic modelling of elasticity tensor fields},
+  author = {Shivanand, SK and Rosić, B and Matthies, HG},
+  journal = {Mathematics and Mechanics of Solids},
+  volume = {31},
+  number = {7},
+  pages = {1500--1549},
+  year = {2026}
+}
+@article{schuttert2026constitutive,
+  title = {Constitutive manifold neural networks},
+  author = {Schuttert, WJ and Rasheed, MIA and Rosić, B},
+  journal = {Journal of Computational Physics},
+  pages = {114912},
+  year = {2026}
+}
+@article{vandijk2024sampling,
+  title = {Sampling free iterative PCE filter for state and parameter estimation of nonlinear dynamical systems},
+  author = {van Dijk, W and Hakvoort, WBJ and Rosić, B},
+  journal = {Journal of Computational Physics},
+  volume = {511},
+  pages = {113118},
+  year = {2024}
+}
+@article{van de weg2024long,
+  title = {Long short-term relevance learning},
+  author = {van de Weg, BP and Greve, L and Rosić, B},
+  journal = {International Journal for Uncertainty Quantification},
+  volume = {14},
+  number = {1}
+}

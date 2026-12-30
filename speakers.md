@@ -128,7 +128,8 @@ Titles and abstracts are still being collected. Speakers may consult the
 
 :::{grid-item-card} Prof. Bojana Rosić
 **TU Wien, Austria**  
-*Keynote talk*
+*Keynote talk*  
+[Read Abstract »](abstracts/day4/bojana-rosic.md#rosic-abstract)
 :::
 
 :::{grid-item-card} Prof. Johann Guilleminot

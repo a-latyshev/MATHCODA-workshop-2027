@@ -15,20 +15,17 @@ All presentations and sessions take place in **Room MSA 3.370** (3rd Floor), Mai
 
 | Time | Monday, 25 Jan (Statistical Inference and Modelling) | Tuesday, 26 Jan (Economics and Stochastic Processes) | Wednesday, 27 Jan (Mathematics for Machine Learning) | Thursday, 28 Jan (Uncertainty in Mechanics) |
 | :--- | :--- | :--- | :--- | :--- |
-| **08:00–08:45** | Registration & Welcome Coffee | - | - | - |
-| **08:45–09:00** | **Opening Ceremony** | - | - | - |
-| **09:00–09:45** | Kent (Keynote) | Chernozhukov (Keynote) | Loureiro (Keynote) | [Rosić](abstracts/day4/bojana-rosic.md#rosic-abstract) (Keynote) |
+| **08:00–08:45** | Registration & Welcome Coffee | — | — | — |
+| **08:45–09:00** | **Opening Ceremony** | — | — | — |
+| **09:00–09:45** | John Kent *(Keynote)* | Victor Chernozhukov *(Keynote)* | Bruno Loureiro *(Keynote)* | [Bojana Rosić](abstracts/day4/bojana-rosic.md#rosic-abstract) *(Keynote)* |
 | **09:45–10:15** | *Coffee Break* | *Coffee Break* | *Coffee Break* | *Coffee Break* |
-| **10:15–11:15** | Simone / Karlis | Amorino / Andrews | Nica / Sell | [Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) / [Alghamdi](abstracts/day4/amal-alghamdi.md#alghamdi-abstract) |
+| **10:15–10:45** | Rosaria Simone | Chiara Amorino | Mihai Nica | [Johann Guilleminot](abstracts/day4/johann-guilleminot.md#guilleminot-abstract) |
+| **10:45–11:15** | Dimitris Karlis | Isaiah Andrews | Torben Sell | [Amal Alghamdi](abstracts/day4/amal-alghamdi.md#alghamdi-abstract) |
 | **11:15–11:30** | *Break* | *Break* | *Break* | *Break* |
-| **11:30–12:30** | Gaunt / Meilan | [Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) / [Henry](abstracts/day2/marc-henry.md#henry-abstract) | Favaro / [Mosig](abstracts/day3/eloy-mosig.md#mosig-abstract) | [Bleyer](abstracts/day4/jeremy-bleyer.md#bleyer-abstract) / [Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
-| **12:30–13:45** | *Lunch Break* | *Lunch Break (until 13:30)* | *Lunch Break* | *Lunch Break* |
-| **13:30–14:00** | - | Pina | - | - |
-| **13:45–14:15** | [Loizidou](abstracts/day1/sophia-loizidou.md#loizidou-abstract) | - | Celli | [Latyshev](abstracts/day4/andrey-latyshev.md#latyshev-abstract) |
-| **14:00–14:30** | - | Rosenbaum | - | - |
-| **14:15–14:45** | - | - | da Maia | - |
-| **15:00–15:30** | - | - | - | **Closing Ceremony & Farewell** |
-| **Social** | - | [15:09 train](social.md#mudam-train) · [16:00 Mudam visit](social.md#mudam-visit) | [19:30 Workshop dinner](social.md#conference-dinner) | - |
+| **11:30–12:00** | Robert Gaunt | [Ali Atabaigialami](abstracts/day2/ali-atabaigialami.md#atabaigi-abstract) | Stefano Favaro | [Jérémy Bleyer](abstracts/day4/jeremy-bleyer.md#bleyer-abstract) |
+| **12:00–12:30** | Andrea Meilan | [Marc Henry](abstracts/day2/marc-henry.md#henry-abstract) | [Eloy Mosig](abstracts/day3/eloy-mosig.md#mosig-abstract) | [Viacheslav Karnaev](abstracts/day4/viacheslav-karnaev.md#karnaev-abstract) |
+| **Afternoon** | *12:30–13:45 Lunch Break*<br>**13:45** [Sophia Loizidou](abstracts/day1/sophia-loizidou.md#loizidou-abstract) | *12:30–13:30 Lunch Break*<br>**13:30** Francisco Pina<br>**14:00** Mathieu Rosenbaum | *12:30–13:45 Lunch Break*<br>**13:45** Lucia Celli<br>**14:15** Luís da Maia | *12:30–13:45 Lunch Break*<br>**13:45** [Andrey Latyshev](abstracts/day4/andrey-latyshev.md#latyshev-abstract)<br>**15:00** Closing Ceremony & Farewell |
+| **Social** | — | **15:09** [Train to Mudam](social.md#mudam-train)<br>**16:00** [Mudam visit](social.md#mudam-visit) | **19:30** [Workshop dinner](social.md#workshop-dinner) | — |
 
 ## Detailed Daily Timetable
 

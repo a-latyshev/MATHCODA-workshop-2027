@@ -348,6 +348,12 @@ td:first-child {
   min-width: 9.5rem !important;
 }
 
+/* Week at a Glance overview table */
+article table:not(.myst-tab-set table) td {
+  vertical-align: top !important;
+  line-height: 1.65 !important;
+}
+
 /* Maintain consistent column alignment across daily schedule tabs */
 .myst-tab-set table th:first-child,
 .myst-tab-set table td:first-child {
